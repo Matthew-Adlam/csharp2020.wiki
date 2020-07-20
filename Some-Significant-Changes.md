@@ -4,7 +4,7 @@
 
 I added an 8th planet because it makes the game hard, and fills my panel.
 
-On 20/7, I revised this change because there are spots to camp the whole time without being hit. I added more planets, to make the total planet count 10.
+On 20/7, I revised this change because there are spots to camp the whole time without being hit. I added more planets, to make the total planet count 10, and also decreased the gap between the planets for the same reason.
 
 ## Make the spaceship start in another place
 
