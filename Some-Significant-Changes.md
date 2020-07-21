@@ -17,3 +17,10 @@ Making the spaceship start in another place makes it easier for the player to na
 ![Code](https://user-images.githubusercontent.com/25237716/86297031-6703e180-bc4e-11ea-9a3c-20bf55e04dd2.PNG)
 
 ![Result](https://user-images.githubusercontent.com/25237716/86297028-64a18780-bc4e-11ea-87e7-de807f253c06.PNG)
+
+## Changing the start/stop system]
+
+I changed the start/stop system from the stop button being controlled by a button to the escape key controlling it. This is to eliminate a bug where people cannot move using the arrow keys.
+
+![Code](https://user-images.githubusercontent.com/25237716/88007411-0c311c00-cb62-11ea-9224-221ba8b93c63.PNG)
+![Result](https://user-images.githubusercontent.com/25237716/88007407-0a675880-cb62-11ea-9f42-e40dc0a830ae.PNG)
