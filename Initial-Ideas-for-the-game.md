@@ -11,3 +11,5 @@ This is the initial idea I had for my game to have, before I knew about the basi
 * Heavy Attack: Big damage but decent chance of missing
 * Health Restoration: Restores health dependent on difficulty
 * Distract: Increase chance of player/AI missing
+* Different Moves based on player style: Offensive - stronger moves but weaker defensive, Defensive - really defensive but not a lot of offensive, Control - a bit of both, Sneaky - distraction expert and decent attack but very poor defensively
+
