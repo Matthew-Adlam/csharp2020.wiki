@@ -1,5 +1,9 @@
 # Some Significant Changes
 
+## Deleting Normal Mode
+
+I wanted some originality on my game, and Normal Mode is not original, and it is frankly a pain to work around, especially when coding Fighter Mode.
+
 ## Adding an 8th planet
 
 I added an 8th planet because it makes the game hard, and fills my panel.
