@@ -4,6 +4,10 @@
 
 I wanted some originality on my game, and Normal Mode is not original, and it is frankly a pain to work around, especially when coding Fighter Mode.
 
+## 2 Player Fighter Mode
+
+Based on user recommendations, 2 player would be more fun than single player.
+
 ## Adding an 8th planet
 
 I added an 8th planet because it makes the game hard, and fills my panel.
