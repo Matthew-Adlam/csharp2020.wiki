@@ -1,5 +1,5 @@
 # Important Info
 
-## Missile
+## 2 Player
 
-I decided not to add a missile(for now), as I think the game is too easy with it, unless I added a limit, etc.
+2 Player is something I could implement, but I don't want to at the moment, as I want to focus on player vs AI.
