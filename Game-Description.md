@@ -1,0 +1,1 @@
+The game concept for this game was the original dodge game, with the pokemon style game (Fighter Mode) being an added extra. Later revision had Fighter Mode as the stand alone game. 
