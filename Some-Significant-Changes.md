@@ -4,9 +4,9 @@
 
 I wanted some originality on my game, and Normal Mode is not original, and it is frankly a pain to work around, especially when coding Fighter Mode.
 
-## 2 Player Fighter Mode
+## Normal Mode back, remastered
 
-Based on user recommendations, 2 player would be more fun than single player.
+I then remembered about the requirement for movement within the game. I am adding Normal Mode back as a bonus game, as I still want Fighter mode to be the main focus.
 
 ## Adding an 8th planet
 
