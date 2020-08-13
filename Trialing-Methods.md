@@ -14,6 +14,8 @@ As of 11/08, the moves for the offensive class are:
 * HUGE Attack - 30% accuracy - 8-13 damage
 * ???
 
+50 starting health
+
 My thoughts are I need to buff huge attack to 35-40% accuracy, but I am not sure yet.
 ### Defensive Class
 ### Sneaky Class
