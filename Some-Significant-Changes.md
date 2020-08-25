@@ -4,9 +4,9 @@
 
 I wanted some originality on my game, and Normal Mode is not original, and it is frankly a pain to work around, especially when coding Fighter Mode.
 
-## Normal Mode back, remastered
+## Sneaky and Control move changes
 
-I then remembered about the requirement for movement within the game. I am adding Normal Mode back as a bonus game, as I still want Fighter mode to be the main focus.
+This is to avoid bugs, and testers said it is unfair to have more than one of defensive boost, strength buff and accuracy boost in a class.
 
 ## Adding an 8th planet
 
