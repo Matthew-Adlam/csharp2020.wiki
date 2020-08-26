@@ -11,7 +11,3 @@ My idea was to have the player face off against the AI in a pokemon style fight.
 * Different Moves based on player style: Offensive - stronger moves but weaker defensive, Defensive - really defensive but not a lot of offensive, Control - a bit of both, Sneaky - distraction expert and decent attack but very poor defensively
 
 Health dependent on class.
-
-## Boss Battle
-
-A movement dependent battle that the boss 'fires' planets at you and you have to dodge them.
