@@ -22,3 +22,5 @@ My thoughts are I need to buff huge attack to 35-40% accuracy, but I am not sure
 ### Control Class
 
 ## Adding a limit for boosting moves
+
+Adding a limit for moves that boost strength, accuracy and defence. These limits are to prevent, for example a player controlling the Defensive class boosting their defence so much that they cannot be damaged. My game testers agreed with this, saying that without the two time use limit, those moves were more balanced.
