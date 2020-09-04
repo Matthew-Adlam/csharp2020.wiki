@@ -21,3 +21,4 @@ My thoughts are I need to buff huge attack to 35-40% accuracy, but I am not sure
 ### Sneaky Class
 ### Control Class
 
+## Adding a limit for boosting moves
