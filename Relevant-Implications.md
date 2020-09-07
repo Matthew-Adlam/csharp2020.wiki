@@ -14,5 +14,8 @@ In my game, the only personal information that the user inputs is a username. Th
 
 ## Aesthetics
 
+My game looks decent. I have a decent amount of colour in my game, which is only for aesthetic purposes. It is to take away from all the brown in my game, and it looks alright. Colour is not a massive priority, but I included some, but not enough to be overwhelming. I added hover effects to some buttons for effect.
+
 ## Functionality
 
+I have spent a long time correcting bugs within my game, as my project management board says. I believe there are still some bugs out there, but I can't find them. Working on browsers and devices is irrelevant at the moment, as it is a c#.net game. All 'links' within my game work, like the back button, 
