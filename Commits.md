@@ -110,3 +110,7 @@
 ## 04/09
 
 [Commented Code, several bug fixes](https://github.com/Matthew-Adlam/csharp2020/commit/3e9398b4c201560f70c6341ca89d3277e9a34871) Commented Code, several bug fixes
+
+## 07/09
+
+[Final Touchups](https://github.com/Matthew-Adlam/csharp2020/commit/07e53b29eddfc4ea71e203e1eed7ba83c9d18c04) Final touchups
