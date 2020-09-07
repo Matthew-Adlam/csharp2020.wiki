@@ -6,7 +6,9 @@ I wanted some originality on my game, and Normal Mode is not original, and it is
 
 ## Sneaky and Control move changes
 
-This is to avoid bugs, and testers said it is unfair to have more than one of defensive boost, strength buff and accuracy boost in a class.
+This is to eliminate bugs, and testers said it is unfair to have more than one of defensive boost, strength buff and accuracy boost in a class.
+
+# Normal Mode Changes
 
 ## Adding an 8th planet
 
