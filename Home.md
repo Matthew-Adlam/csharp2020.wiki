@@ -11,9 +11,6 @@ A description of my game.
 [Home](https://github.com/Matthew-Adlam/csharp2020/wiki)
 The home page. (this page)
 
-[Important Information](https://github.com/Matthew-Adlam/csharp2020/wiki/Important-Information)
-Some important information about this project.
-
 [Initial Ideas](https://github.com/Matthew-Adlam/csharp2020/wiki/Initial-Ideas-for-the-game)
 Some of the initial ideas for the game.
 
