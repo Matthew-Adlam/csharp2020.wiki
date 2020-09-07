@@ -14,6 +14,8 @@ The home page. (this page)
 [Initial Ideas](https://github.com/Matthew-Adlam/csharp2020/wiki/Initial-Ideas-for-the-game)
 Some of the initial ideas for the game.
 
+[Recordings](https://github.com/Matthew-Adlam/csharp2020/wiki/Recordings) The recordings for the game.
+
 [Relevant Implications](https://github.com/Matthew-Adlam/csharp2020/wiki/Relevant-Implications)
 Some of the relevant implications of my game.
 
